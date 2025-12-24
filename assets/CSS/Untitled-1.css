@@ -1,0 +1,62 @@
+
+.footer-main {
+    display: block;
+    
+    padding: 20px 0px;
+}
+
+.footer-inner-main {
+    display: flex;
+}
+
+.footer-child {
+    width: 25%;
+}
+
+.footer-heading {
+    margin: 15px 0px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.footer-main .footer-inner-main .footer-child ul li {
+    padding: 10px 0px;
+    transition: 0.5s;
+}
+
+.footer-main .footer-inner-main .footer-child ul li a {
+    columns: #fff;
+}
+
+.footer-main .footer-inner-main .footer-child ul li:hover {
+    transform: translate(10px, 0px);
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0px;
+    position: relative;
+}
+
+h1::before {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 200px;
+    background-color: gray;
+    top: 50%;
+    left: 30%;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 200px;
+    background-color: gray;
+    top: 50%;
+    right: 30%;
+}
+
+/* Footer CSS End */
